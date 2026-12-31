@@ -1,5 +1,5 @@
 # Contacts Application
-- **Reading Text from contact list **: A Java program that reads contact information from a text file and displays the data 
+- **Reading Text from contact list**: A Java program that reads contact information from a text file and displays the data 
 - **Directory Explorer**: console application that allows users to navigate and manipulate the file system, reinforcing concepts of object-oriented programming, recursive methods, and file I/O operations.in a formatted way.
 
 ## Core
